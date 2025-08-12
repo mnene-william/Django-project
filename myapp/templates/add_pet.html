@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<form method="POST" enctype="multipart/form-data" >
+{% csrf_token %}
+
+    <div>
+      <label>Name</label>
+      {{form.name}}
+    </div>
+     <div>
+      <label>Description</label>
+      {{form.description}}
+    </div>
+    <div>
+      <label>Image</label>
+      {{form.pet_image}}
+    </div>
+    <button type="submit">Save</button>
+</form>
+{% endblock %}
